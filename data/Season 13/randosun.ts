@@ -5,7 +5,7 @@ Season13.Runs.push(
         ColorSecondary: "#FF7000",
         ColorPrimary: "#713100",
         Duration: "255d",
-        StartDate: "2026-12-06T21:00:00Z",
+        StartDate: "2026-12-05T21:00:00Z",
         HostName: "0p’gdou5",
         HostImage: "img/hosts/9l.png",
         HostImageSource: "",
